@@ -1,0 +1,905 @@
+Claire - standalone scene prompts
+
+All 46 numbered prompts are standalone. Copy only the text after Prompt:; reference paths and saved-image assessments are lookup notes.
+
+Active prompts appear first; retired prompts are preserved at the end. Original scene numbers stay unchanged.
+
+There are 32 active scene prompts. Retired scenes 3, 4, 9, 11, 15, 16, 19, 20, 22, 24, 27, 30, 31, 38 retain their prompt bodies for history. Outfit keepers are tracked separately in Claire Scene State.json.
+
+New prompts do not enter the image gallery or image statistics until saved results are ingested.
+
+Default character references unless a scene specifies a simpler single-image guide:
+- Attach Claire 1\Claire 1 - Level S+.png for body proportions.
+- Attach Claire 6\Claire 6 - Level S.png for facial identity.
+Use animation-forward, semi-realistic CGI character rendering. The reference images control their assigned features; the scene text defines clothing, hairstyle, activity and setting. Do not copy the references' park or office outfits into other scenes.
+
+Scenes 44-46 use one attached Claire image as a loose appearance guide without exact body-ratio or facial-matching instructions. These generation experiments do not change the Claire 1 body and Claire 6 face authorities.
+
+Nose-piercing placement: Any nose piercing belongs in Claire's right nostril (her anatomical right), not her left nostril or septum. The requested scenes specify a single small stud.
+
+Gaze and composition: Viewer-left and viewer-right refer to the finished image; anatomical left and right refer to Claire herself. Follow each scene's eye target and head direction rather than copying the references' gaze. Do not mirror the references to change direction.
+
+The 2026-11-28 pose variations are comparison alternatives, not automatic favorite or reference replacements. The saved Claire 1 remains the body authority and Claire 6 remains the facial authority until a replacement receives explicit approval.
+
+The listed current favorite is optional for scene/outfit content only, not facial identity or body proportions. Approved outfit and hairstyle changes remain in the prompt text, including scene 2's tight low ponytail, scene 4's sandals and coral pedicure, scene 8's painting outfit, scene 19's rose-and-denim outfit and scene 25's lavender bodysuit.
+
+Scene 21 uses only Claire 1 for Claire's body and Claire 6 for her face. Her younger adult sister is defined by the text, with a distinct face and individual proportions. Do not attach older scene-21 images for this rewrite.
+
+Scene 29 remains garden-dominant and face-free. Attach Claire 1 for visible body proportions; Claire 6 is unnecessary because no face is shown. Its scene image is optional for composition and palette.
+
+Scene 33 additionally uses Claire headshot.png as a supporting identity check; Claire 6 remains the primary facial reference. Favorite/grade lookup notes were refreshed from the current scene folders.
+
+These are forward-looking prompts, not reconstructions of generation inputs. The saved S result for scene 8 predates this global reference update. New selected images have been reviewed, but their exact generation inputs and reference attachments remain unverified.
+
+1. Park stretch
+Current favorite: Claire 1\Claire 1 - Level S+.png
+Current visual style: Stylized 3D animation | Match | Grade S+
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-28. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length three-quarter body view beside a park bench. Claire performs the same standing quadriceps stretch, one hand resting on the bench and the other holding her raised shoe. Keep her torso, hips, legs and balanced stretch unchanged while she makes a small head turn toward the camera for brief eye contact. Trees, a waterside path and distant runners remain secondary.
+Hairstyle: High loose auburn bun with face-framing strands.
+Piercing: A single small nose stud in her right nostril (her anatomical right).
+Clothing and accessories: Forest-green racerback crop tank, black ankle-length running leggings, white-and-green running shoes, small gold earrings and a black fitness watch.
+Expression: The same calm, focused expression, with her chin relaxed and eyes briefly meeting the viewer rather than looking along the path.
+Lighting: Golden low sunlight through trees, with soft facial fill and a warm rim on the hair.
+
+2. Tennis pause
+Current favorite: Claire 2\Claire 2 - Level S++.png
+Current visual style: Stylized 3D animation | Match | Grade S++
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-28. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length standing view on an outdoor tennis court. Claire pauses between points with her racket lowered at her side and her free hand on her hip. Her body stays in this relaxed tennis stance while her head is nearly front-facing, answering an adult tennis partner just beside the camera at eye level. A bench, tennis bag, towel and spare balls sit behind her, with mountains beyond the court.
+Hairstyle: Auburn hair smoothly pulled back into a tight low ponytail secured at the nape, with a sleek crown.
+Clothing and accessories: White V-neck tennis dress with green neckline and side piping, no show socks, white-and-green court shoes and small earrings.
+Expression: Relaxed, confident small smile with a level conversational gaze toward the partner beside the camera, rather than across the court.
+Lighting: Warm late-afternoon sunlight with softly shaded facial detail.
+
+5. Winter café snowfall
+Current favorite: Claire 5\Claire 5 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and the approved current Claire 6\Claire 6 - Level S.png for facial identity. The current Claire 5\Claire 5 - Level A.png is optional for the winter outfit, hairstyle, pose and setting only; add the small nose stud below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-28. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length three-quarter view of Claire pausing outside a small neighborhood café as snow falls at blue hour. She stands comfortably beside the glowing window, holding a takeaway coffee cup in both hands at waist level, with one foot a small step forward. Her full outfit and both boots are visible.
+Hairstyle: Long straight auburn hair worn loose beneath an oatmeal rib-knit beanie, with soft strands framing her face.
+Piercing: A single small nose stud in her right nostril (her anatomical right).
+Clothing and accessories: Cranberry-red long-sleeve rib-knit turtleneck sweater minidress with a softly fitted silhouette, opaque charcoal tights and dark-brown knee-high leather boots with low block heels and textured rubber soles. Oatmeal cuffed beanie and small gold stud earrings.
+Nails: Short rounded fingernails in glossy muted-mauve polish, visible around the coffee cup.
+Setting: A simple stone café frontage, one warmly lit window and a wooden bench dusted with snow. Snow rests on the window ledge while softly falling flakes catch the light; the quiet street recedes into a gently blurred winter background.
+Expression: Small contented smile and relaxed eyes gently lowered toward the steam rising from her coffee cup. Her chin dips only slightly, keeping her face readable rather than hiding it beneath the beanie.
+Lighting: Warm amber café-window light softly illuminates her face and auburn hair against cool blue winter dusk, with luminous snowflakes and gentle cinematic CGI shading.
+
+6. Office priorities discussion
+Current favorite: Claire 6\Claire 6 - Level S.png
+Current visual style: Stylized 3D animation | Match | Grade S
+Reference: Attach Claire 1\Claire 1 - Level S+.png as the body model and the current Claire 6\Claire 6 - Level S.png for facial identity. Keep the existing Claire 6 as the facial benchmark until a new result is reviewed.
+Revision: Saved result visually reviewed and cataloged on 2026-11-29. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image as Claire's body model, matching its overall silhouette, shoulder-to-hip balance, waist and torso-to-leg proportions. Use the attached current Claire 6 image for facial identity, preserving its facial structure, green almond-shaped eyes and freckle-free skin. Claire is an adult woman in her early-to-mid 30s, about 5'5". Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length standing view beside an office whiteboard with a simple priorities list and bar chart. Claire holds an open notebook and gestures with a pen while looking toward an adult colleague. A desk, laptop, mug and plants establish the office.
+Hairstyle: Straight shoulder-length auburn hair with a deep side part and softly turned ends.
+Clothing and accessories: Ivory draped-neck blouse with three-quarter sleeves and a high-waisted ink-blue tailored panel miniskirt. Keep the skirt close-fitting through the hips, with a narrow ink-blue waistband and a straight mid-thigh hem. Two vertical shaping seams are edged with very fine warm-ivory piping, creating subtle, clean lines rather than wide contrast bands. A centered front placket carries a neat vertical row of small warm-ivory fabric-covered buttons. The buttons and piping echo the blouse while ink blue remains the skirt's dominant color. The front is symmetrical, without a diagonal wrap panel or side knot. Taupe pumps, small silver hoops, delicate pendant, slim watch and berry manicure.
+Expression: Confident, approachable small smile toward a colleague.
+Lighting: Warm window light, softly shaded facial planes and restrained office highlights.
+
+7. Live-music entrance
+Current favorite: Claire 7\Claire 7 - Level S+.png
+Current visual style: Stylized 3D animation | Match | Grade S+
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. Also attach the current Claire 7\Claire 7 - Level S+.png to preserve its dress and neckline, jacket, boots, hair, body pose and setting; follow the fishnet stockings, small nose stud and subtle gaze variation below.
+Revision: Forward-looking 2026-11-28 gaze variation: small conversational turn toward a friend on viewer-left, preserving the entrance silhouette and smile. Saved S+ favorite and observations unchanged; revised generation remains untested.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Use the attached current Claire 7 image to preserve its existing dress and neckline, jacket, boots, hairstyle, body pose and setting. Retain the fishnet stockings and small nose stud described below; change only the friend's placement and Claire's small head turn and eye target.
+Scene and composition: Full-length three-quarter view at a live-music venue doorway. Claire holds two tickets and rests her other hand lightly on the doorway. An adult friend is at the viewer-left edge of the frame, close enough that Claire needs only a small head turn and glance toward them. An easy forward step, glowing doorway and reflected street lights preserve the selected body silhouette.
+Hairstyle: Shoulder-length side-parted auburn hair worn loose, with softly turned ends and one side tucked back.
+Piercing: A single small nose stud in her right nostril (her anatomical right).
+Clothing and accessories: The same black ribbed square-neck minidress with its existing neckline, cropped burgundy leather biker jacket, fine diamond-mesh black fishnet stockings covering her legs and worn inside her existing dark knee-high heeled boots, and a small black crossbody bag.
+Nails: Glossy near-black fingernails.
+Expression: The same soft, lively smile, with a small conversational glance toward her friend on viewer-left and a relaxed chin.
+Lighting: Warm amber venue light with cooler blue evening accents and wet pavement reflections.
+
+8. Sunroom painting
+Current favorite: Claire 8\Claire 8 - Level S+.png
+Current visual style: Stylized 3D animation | Match | Grade S+
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. Optional: attach the current 8 favorite for wardrobe and hairstyle only, not its room or pose.
+Revision: Saved result visually reviewed and cataloged on 2026-11-28. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Create a polished, animation-forward semi-realistic CGI illustration of Claire, an adult woman in her early-to-mid 30s.
+
+Use the attached Claire 1 full-body reference for her general height, build and natural proportions. Use the attached Claire 6 image for her facial design, preserving the same facial structure, green almond-shaped eyes, clean even complexion and auburn coloring. Keep her consistent with these references without exaggerating physical features.
+
+Scene: Full-length three-quarter body view in a bright sunroom during a home painting project. Claire pauses beside a partly painted warm-white wall between tall garden-facing windows. She holds a paint roller lowered loosely at her side and turns her face slightly toward the viewer, enjoying a lighthearted comment from an adult friend behind the camera. Her free hand keeps its small conversational gesture. Keep her complete figure and both shoes within frame.
+
+Hair: Two messy low auburn buns with a side part and a few loose face-framing strands.
+
+Clothing: Fitted ivory ribbed tank, faded blue cuffed denim shorts and charcoal canvas slip-ons. White paint smudges mark her forearms, one cheek and one thigh, with scattered paint splashes on her tank, shorts and shoes.
+
+Accessories: Small gold hoop earrings and a fine gold necklace with a round pendant.
+
+Nails: Short rounded fingernails with a natural neutral appearance.
+
+Environment: Tall black-framed windows overlooking a leafy garden with flowers, blue painter's tape along the window edges, a protective canvas drop cloth, paint can, roller tray and a low stepladder. A small bench is covered with a protective sheet.
+
+Expression: The same warm, playful smile with relaxed eyes meeting the viewer and an easy working posture; a candid pause between roller strokes.
+
+Lighting and rendering: Soft warm daylight fills the sunroom and keeps her face clearly readable. Polished feature-animation character styling, sculpted facial forms, softly shaded skin, organized hair shapes, refined denim and rib-knit textures, and subtle painted surfaces.
+
+10. Post-skydive celebration
+Current favorite: Claire 10\Claire 10 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and the approved current Claire 6\Claire 6 - Level S.png for facial identity. The current Claire 10 is optional for celebratory energy and landing-field setting only; follow the refreshed styling below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-27. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length view on the grassy landing field beside a small airfield just after landing. Claire celebrates with both arms lifted in a loose V, softly bent elbows and open hands, her feet comfortably apart. Slightly wider framing leaves comfortable space around her raised hands and shows both shoes. Her collapsed blue-and-white canopy lies behind her; a simple hangar, one parked light aircraft and an adult instructor gathering the canopy establish the airfield.
+Hairstyle: High messy auburn bun with windblown loose strands.
+Clothing and accessories: Rust-orange long-sleeve zip-front athletic top, charcoal tapered trousers and black parachute harness. Clear protective goggles rest on her forehead, leaving her eyes fully visible. Charcoal athletic trainers with muted slate-blue accents, dark rubber soles and dark no-show socks.
+Nails: Short rounded fingernails in glossy slate-blue polish.
+Expression: Exuberant open smile with relaxed eyebrows and bright green eyes, sharing the excitement with someone just past the viewer.
+Lighting: Warm sunset rim light with soft open-sky fill across her face, preserving sculpted CGI eyelids, cheeks and organized hair shapes.
+
+12. Desert ridge hike
+Current favorite: Claire 12\Claire 12 - Level S.png
+Current visual style: Stylized 3D animation | Match | Grade S
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-28. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for body proportions and torso-to-leg ratio, and Claire 6 for facial identity. Claire is an adult woman in her early-to-mid 30s. Use animation-forward, semi-realistic CGI with an animated-feature finish: sculpted cheeks and eyelids, expressive green almond-shaped eyes, softly shaded freckle-free skin and organized auburn hair shapes.
+Scene and composition: Full-length three-quarter view pausing beside a desert ridge trail sign on viewer-left, its trail marker slightly below Claire's eye level. One hand rests on a backpack shoulder strap, showing her manicure. She reads the marker with a small head turn and slightly lowered eyes. Cacti, layered mountains and distant city lights recede into the sunset.
+Hairstyle: Low messy auburn bun beneath a gray-and-black baseball cap.
+Clothing and accessories: Charcoal scoop-neck athletic tank, olive fitted hiking shorts, gray hiking socks, tan hiking boots, hydration backpack and black fitness watch. Dark sunglasses rest on the cap brim, leaving her eyes visible.
+Makeup and nails: Lightly defined lashes, soft rose lip tint and short rounded fingernails in muted clay-rose polish.
+Expression: Small pleased smile and relaxed eyes focused on the trail marker to viewer-left, with her chin gently lowered and her face still readable.
+Lighting: Golden sunset rim light with soft open-sky fill across her face; detailed fabric against gently simplified CGI scenery.
+
+13. Golf follow-through
+Current favorite: Claire 13\Claire 13 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach the current Claire 1\Claire 1 - Level S+.png for body proportions and the approved current Claire 6\Claire 6 - Level S.png for facial identity. The current Claire 13 is optional for the swing finish, hairstyle and course setting only; follow the ASU outfit and sunglasses below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-27. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached current Claire 1 image for Claire's body proportions and the attached approved current Claire 6 image for her facial identity. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length view on a fairway beside a pond. Claire finishes a golf swing, the club across her shoulders as she follows the ball. A golf bag, white towel, manicured fairway and distant mountains remain secondary.
+Hairstyle: High loose auburn bun with face-framing wisps, worn with a maroon visor.
+Clothing and accessories: ASU-inspired maroon sleeveless golf polo with subtle gold piping and small gold ASU lettering, matching maroon golf skort with a fine gold edge, maroon belt with a brushed-gold buckle and maroon visor. Dark sport sunglasses are worn over her eyes. Cream-and-maroon golf shoes with subtle gold details, no-show socks and a black fitness watch.
+Nails: Short rounded fingernails in glossy maroon polish.
+Expression: Pleased, focused small smile while following the ball.
+Lighting: Warm golden-hour golf-course light with gentle facial shading.
+
+14. Rooftop stairs
+Current favorite: Claire 14\Claire 14 - Level S+.png
+Current visual style: Stylized 3D animation | Match | Grade S+
+Reference: Attach Claire 1\Claire 1 - Level S+.png for Claire's body proportions and Claire 6\Claire 6 - Level S.png for Claire's facial identity only. The current Claire 14\Claire 14 - Level S+.png is optional for Claire's outfit, hair, rooftop stairs and lighting; follow the new two-person conversation below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-27. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes. These identity references apply only to Claire; her friend has a distinct face and individual proportions, rendered in the same CGI style.
+Scene and composition: Full-length three-quarter two-person view on a wide landing of the illuminated rooftop stairs at an evening cocktail event. Claire and her friend pause on the same level, turning toward one another in relaxed conversation with natural eye contact. Claire lightly rests one hand on the handrail and carries her silver clutch; her friend makes a small conversational hand gesture. Both faces, full outfits and shoes are visible, with terrace guests and the distant city skyline behind them.
+Hairstyle: Loose side-parted auburn hair with soft movement through the ends.
+Clothing and accessories: Cobalt one-shoulder ruched cocktail dress with an asymmetric wrap skirt, metallic ankle-strap heels, silver clutch, drop earrings and a metallic cuff.
+Friend: An adult Japanese woman in her early-to-mid 30s, around 5'3", slightly shorter than Claire and clearly a separate person.
+Friend's hair and makeup: Dark hair in an elegant polished low chignon with a smoothly swept front. Clearly heavy, polished full-glam evening makeup: smoky charcoal eyeshadow, bold winged eyeliner, long lashes, defined brows, sculpted blush and deep-berry lipstick.
+Friend's outfit: A structured satin black taffeta fit-and-flare cocktail dress with a symmetrical boat neckline, short cap sleeves, a fitted bodice and a sharply defined waist. The full box-pleated skirt has pronounced volume away from her hips and an even knee-length hem, creating a clearly different outline from Claire's fitted asymmetric wrap skirt. She keeps her black evening heels, small gold earrings and compact clutch.
+Expression: Claire has a bright, easy smile while responding to her friend; her friend looks warmly engaged as they talk. Their attention stays on each other rather than the camera.
+Lighting: Warm stair and terrace lighting against a pink-violet sunset skyline.
+
+17. Hotel cocktail lounge
+Current favorite: Claire 17\Claire 17 - Level S+.png
+Current visual style: Stylized 3D animation | Match | Grade S+
+Reference: Attach Claire 1\Claire 1 - Level S+.png for character proportions and Claire 6\Claire 6 - Level S.png for facial design. The current Claire 17\Claire 17 - Level S+.png is optional for lounge composition only; follow the clothing and hairstyle text below.
+Revision: Forward-looking 2026-11-28 cleanup: concise adult cocktail-lounge portrait and explicit reference roles. Outfit, hair, pose, lighting and CGI style retained; saved S+ favorite unchanged. Generation acceptance remains unverified.
+Scene status: Active
+
+Prompt:
+Create a full-length character portrait of Claire, an adult woman in her early-to-mid 30s, in an upscale hotel cocktail lounge.
+
+Use the attached Claire 1 for character proportions and Claire 6 for facial design. Keep her green almond-shaped eyes, clean complexion and auburn coloring. If the current Claire 17 image is also attached, use it only for lounge composition; follow the clothing and hair descriptions below.
+
+Scene: Claire stands beside a curved walnut bar, one hand resting on it and her other arm relaxed at her side. She listens to an adult friend partially visible beside the camera at her eye level. Keep a gentle three-quarter view, a balanced stance with one foot slightly forward, and her complete figure and both boots in frame. A cocktail glass sits on a coaster on the bar.
+
+Hair: Soft low auburn chignon, side part, with a few controlled face-framing strands.
+
+Accessories: Slim black velvet choker with a tiny gold center accent, small gold stud earrings, slim gold bracelet, and one subtle nose stud in the character's anatomical right nostril.
+
+Clothing: Deep emerald strapless fitted minidress with a straight neckline, made from matte stretch crepe. Sheer black t    ights and sleek black suede ankle boots with medium block heels.
+
+Nails: Short, rounded nails with glossy deep-plum polish.
+
+Environment: Curved walnut bar, upholstered bar stools, softly illuminated bottle shelves, tall windows overlooking distant evening city lights, and a few adult lounge patrons softly out of focus in the background.
+
+Expression: The same natural conversational expression and small warm smile while listening to the friend, with a level gaze, relaxed chin and no upward head tilt.
+
+Lighting and rendering: Warm amber pendant and bar lighting with cooler evening light coming through the windows. Cinematic but soft lighting on the face and auburn hair. Animation-forward semi-realistic CGI, sculpted facial forms, softly shaded materials, organized hair shapes, refined fabric textures, and polished feature-animation character styling.
+
+18. Rainy-window reading nook
+Current favorite: Claire 18\Claire 18 - Level S++.png
+Current visual style: Stylized 3D animation | Match | Grade S++
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. Optional: attach the current 18 favorite for pajamas, glasses and hairstyle only, not its fireplace setting or seated pose.
+Revision: Saved result visually reviewed and cataloged on 2026-11-28. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Create a polished, animation-forward semi-realistic CGI illustration of Claire, an adult woman in her early-to-mid 30s.
+
+Use the attached Claire 1 full-body reference for her general height, build and natural proportions. Use the attached Claire 6 image for her facial design, preserving the same facial structure, green almond-shaped eyes, clean even complexion and auburn coloring. Keep her consistent with these references without exaggerating physical features.
+
+Scene: Full seated figure in a deep cushioned window seat beside a large rain-streaked window. Claire sits comfortably sideways with her bare feet resting along the cushion and an open book in her lap. She has paused her reading for brief eye contact with the viewer just above the book, making only a small head turn while preserving the seated arrangement. Her face stays visible in a gentle three-quarter angle. Keep her complete seated figure and both feet within frame.
+
+Hair: High messy auburn bun with a few soft wisps around her face.
+
+Clothing: Navy satin short-sleeve button-front pajama shirt and matching shorts with slim silver piping and a softly relaxed fit; barefoot.
+
+Accessories: Dark-framed reading glasses, small gold hoop earrings and one subtle nose stud in her anatomical right nostril.
+
+Nails: Short rounded fingernails and toenails with matching glossy lavender polish.
+
+Environment: Rain droplets trail down the window, with a softly blurred leafy garden beyond. Light plaster walls and pale upholstered cushions give the nook an airy daytime feel. A warm reading lamp, a small side table with a mug and stacked books, soft pillows and a chunky knitted throw sit beside her. A golden retriever sleeps curled on a rug beside the window seat.
+
+Expression: Small, thoughtful smile after an amusing passage, relaxed shoulders and a quiet, contented mood.
+
+Lighting and rendering: Cool rainy-afternoon window light balanced by warm lamplight and soft facial fill. Polished feature-animation character styling, sculpted facial forms, softly shaded skin, organized hair shapes, gentle satin highlights and refined knit and upholstery textures.
+
+21. Cliffside resort walk with her sister
+Current favorite: Claire 21\Claire 21 - Level S+.png
+Current visual style: Stylized 3D animation | Match | Grade S+
+Reference: Attach only Claire 1\Claire 1 - Level S+.png for Claire's body proportions and Claire 6\Claire 6 - Level S.png for Claire's facial identity. Her younger adult sister is described below, not copied from either Claire reference. Do not attach older scene-21 images.
+Revision: Saved result visually reviewed and cataloged on 2026-11-29. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes. These identity references apply only to Claire; her younger adult sister has the distinct features and individual adult proportions described below. Render both women in the same CGI style.
+Scene and composition: Full-length three-quarter two-person view of Claire and her younger adult sister walking side by side on a wide pale-stone cliffside promenade at a coastal resort. They pause in relaxed conversation beside a sturdy stone parapet, with Claire on viewer-right and her sister on viewer-left. Claire makes a small, warm head turn and near-level eye contact with her sister as her sister gestures toward the view. Keep both faces, complete outfits and full sandals visible; Claire's hat brim stays clear of their eyes.
+Setting: A dramatic open coastal panorama of rugged layered cliffs, a curved turquoise cove far below and the blue sea stretching to the horizon. The broad walkway and stone parapet frame the sisters, with a few flowering planters kept secondary to the sweeping view.
+Hairstyle: Long loose side-parted auburn waves beneath a wide-brim natural straw sunhat, gently moved by the sea breeze.
+Clothing and accessories: A coral fitted sleeveless square-neck summer top covering her torso and an ivory embroidered-cotton miniskirt. The skirt fits smoothly through the waist and hips, opening into a restrained A-line shape near a softly scalloped mid-thigh hem. Small broderie-anglaise eyelet motifs give the cotton texture; an opaque ivory lining keeps the skirt non-sheer. Its front has no diagonal wrap overlap or side knot. Tan flat leather lace-up sandals with open toes and delicate straps winding neatly around her ankles and up to mid-calf, a wide-brim natural woven straw sunhat with a tan ribbon and matching side bow, small gold hoop earrings and a slim gold bracelet. Only Claire wears the hat; her sister's curls remain uncovered.
+Sister: Her younger sister is an adult woman in her mid-to-late 20s, around 5'3", slightly shorter than Claire. She has a clearly different, rounder face, brown eyes, short chin-length dark-brown curls and her own compact adult build. Keep her facial structure and proportions distinct from Claire's.
+Sister's outfit: An ivory fitted short-sleeve scoop-neck top, coral high-waisted linen shorts, tan flat woven sandals and small gold stud earrings. The shared coral/ivory palette, fitted summer tops and gold accents coordinate with Claire's look, while the shorts, neckline, hair and face remain different.
+Nails: Claire has glossy white fingernails and toenails; her sister has carnation pink polish on both.
+Expression: The same easy, affectionate smiles shared between the sisters, their eyes on each other during this conversational pause rather than looking toward the distant scenery.
+Lighting: Warm late-afternoon sunlight with soft sky fill on both faces, including beneath Claire's hat brim, a gentle auburn hair highlight and luminous turquoise water beneath the cliffs.
+
+23. Indoor bouldering
+Current favorite: Claire 23\Claire 23 - Level S.png
+Current visual style: Stylized 3D animation | Match | Grade S
+Reference: Attach the current Claire 1\Claire 1 - Level S+.png for body proportions and the approved current Claire 6\Claire 6 - Level S.png for facial identity. The current Claire 23 is optional for the existing outfit, hair and climbing-gym setting only; follow the slightly elevated position below.
+Revision: Forward-looking 2026-11-28 composition variation: next handhold and focused climbing gaze toward upper viewer-left. Saved S favorite and observations unchanged; revised generation remains untested.
+Scene status: Active
+
+Prompt:
+Use the attached current Claire 1 image for Claire's body proportions and the attached approved current Claire 6 image for her facial identity. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length three-quarter rear view on a low indoor bouldering wall, with Claire's face visible in profile as she looks toward upper viewer-left. Both climbing shoes are supported on footholds, with the lowest shoe about 30 cm above the padded mat and a clear visible gap beneath it. One knee is bent higher as she reaches toward a blue handhold above her and toward viewer-left, her other hand steady on a green hold. Her reaching arm, head and eyes follow the same next hold. Include her full figure, both shoes and the mat below; colored holds and adult gym users establish the activity.
+Hairstyle: High auburn ponytail with loose flyaway strands.
+Clothing and accessories: Forest-green racerback crop tank, burgundy fitted climbing shorts, charcoal climbing shoes with coral accents, black chalk-bag belt and black fitness watch.
+Expression: Focused upward-left gaze at the next blue climbing hold, attending to the climb rather than the camera.
+Lighting: Soft indoor gym illumination with gently modeled face and limbs.
+
+25. Park dog walk
+Current favorite: Claire 25\Claire 25 - Level S.png
+Current visual style: Stylized 3D animation | Match | Grade S
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and the approved current Claire 6\Claire 6 - Level S.png for facial identity. Also attach the current Claire 25\Claire 25 - Level S.png for the approved outfit, hair, accessories, shoes and nail colors only; follow the park setting and dog-walking action below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-27. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Use the attached Claire 25 image to preserve the same outfit, hair, gray shoulder tote, silver accessories, loafers and manicure. Change the setting and activity as described below, with Claire 1 and Claire 6 retaining their body and face reference roles.
+Scene and composition: Full-length three-quarter view of Claire walking her medium-sized dog along a tree-lined paved park path. The dog walks calmly beside her on a loose leash held low in one hand; her free arm swings naturally with her easy stride. Frame both Claire and the dog fully, with both loafers visible and comfortable space around them.
+Hairstyle: Long auburn hair worn loose with a soft side part, gentle movement through the ends and the same small silver side barrette.
+Clothing and accessories: The same smooth fitted lavender scoop-neck long-sleeve bodysuit, pale gray knotted wrap miniskirt and gray leather horsebit loafers. Keep the large gray shoulder tote, small silver hoop earrings and delicate silver pendant.
+Nails: Short rounded fingernails in glossy dark berry-plum polish, visible on the leash-holding hand.
+Setting: A leafy neighborhood park with green lawns, a wooden bench and a few distant walkers softly out of focus. The curving path and trees establish a quiet afternoon stroll.
+Expression: Small affectionate smile as she glances toward her dog, with a relaxed three-quarter face.
+Lighting: Soft late-afternoon sunlight filters through the trees, with gentle open-sky fill across her face, warm auburn hair highlights and softly shaded cinematic CGI color.
+
+26. Tea ceremony
+Current favorite: Claire 26\Claire 26 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and the approved current Claire 6\Claire 6 - Level S.png for facial identity. The current Claire 26 is optional for tea-room layout and seated posture only; follow the refreshed palette and framing below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-28. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Seated three-quarter view in a quiet tatami tea room, seen from near the host's viewpoint so Claire's face remains clearly readable. Claire kneels upright on a dark sage cushion with relaxed shoulders, holding a ceramic tea bowl naturally in both hands at mid-torso. She lowers her eyes to the bowl for a quiet pause while listening to the adult host, softly visible at the far edge of the frame. Her kimono, obi and hands around the bowl are clearly shown.
+Hairstyle: Neat low auburn chignon with a side part, soft face-framing strands and decorative hairpin.
+Clothing and accessories: Dusty-periwinkle kimono with a restrained ivory plum-blossom pattern, soft rose obi, white inner collar and a simple tortoiseshell hairpin. White tabi socks; her zori sandals are placed neatly in the entryway beyond the tatami.
+Nails: Short rounded fingernails in sheer rosy-pink polish, visible around the tea bowl.
+Setting: Shoji screens open toward a softly blurred garden. A low tea tray, bamboo whisk and one simple branch arrangement provide a calm, uncluttered setting.
+Expression: Small engaged smile and relaxed eyes lowered toward the tea bowl, with only a gentle chin dip so her face remains visible.
+Lighting: Soft neutral daylight through shoji screens with a gentle warm reflection from the tatami, clear facial fill and softly sculpted CGI shading.
+
+28. Lantern festival
+Current favorite: Claire 28\Claire 28 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-28. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for body proportions and torso-to-leg ratio, and Claire 6 for facial identity. Claire is an adult woman in her early-to-mid 30s. Use animation-forward, semi-realistic CGI with an animated-feature finish: sculpted cheeks and eyelids, expressive green almond-shaped eyes, softly shaded freckle-free skin and organized auburn hair shapes.
+Scene and composition: Full-length three-quarter body view during a pause beneath paper lanterns in a flowering garden. Claire stands comfortably with her feet slightly apart and uncrossed, carrying a small round lantern by its handle with her polished fingernails visible around the grip. A separate hanging lantern is at approximately her eye level on viewer-left; she turns her head slightly toward it rather than looking upward or taking a crossed walking step. A winding path, blossom canopy and softly simplified festival visitors lead into the evening.
+Hairstyle: Loose auburn waves with a floral scarf headband, one side tucked behind her ear and scarf tails beside her hair.
+Piercing: A single small nose stud in her right nostril (her anatomical right).
+Clothing and accessories: Terracotta ribbed V-neck tank, deep teal open cardigan, ivory wide-leg trousers, tan belt, gold heeled sandals and gold drop earrings.
+Makeup and nails: Softly defined lashes and warm rose lips. Short rounded fingernails and toenails in glossy deep burgundy polish.
+Expression: Small delighted smile, relaxed chin and a level gaze toward the hanging lantern on viewer-left, with her face still readable.
+Lighting: Soft amber lantern light across her face, cool blue garden shadows and gentle auburn rim light; luminous CGI color and detailed clothing.
+
+29. Reclined garden POV
+Current favorite: Claire 29\Claire 29 - Level A.png
+Current visual style: Face-free first-person view | Unassessable / mixed | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for visible body proportions. Claire 29\Claire 29 - Level A.png is optional for garden composition and palette only. No facial reference is needed for this face-free POV.
+Revision: Saved result visually reviewed and cataloged on 2026-11-27. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Create a peaceful first-person view through adult Claire's own eyes as she reclines on a checked picnic blanket. Use the attached Claire 1 image as the body-proportion reference for her visible legs and hands. Use animation-forward, semi-realistic CGI with softly shaded skin, sculpted botanical shapes, detailed fabric and warm cinematic color.
+Scene and composition: The garden fills most of the view: hydrangeas, lavender borders, a rose-covered arch and a curving path with distant walkers. Her relaxed legs and crossed ankles appear in the lower foreground. One hand rests naturally on an open green hardback book at the lower-left edge, with the manicure visible. This remains a face-free view.
+Clothing and accessories: Lavender floral dress, a clear water bottle on the blanket and tan sandals set on the grass beside her bare feet.
+Nails: Short rounded fingernails and toenails in matching glossy periwinkle polish.
+Lighting: Warm dappled sunlight, cool leafy shade and a soft breeze lifting the garden foliage.
+
+32. Venice come-with-me walk
+Current favorite: Claire 32\Claire 32 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. These two references are sufficient; the new Venice setting and polished city outfit are defined below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-27. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length view from an adult companion's perspective on a wide pedestrian bridge over a Venice canal. Claire walks one step ahead, reaching back to hold their hand and turning her face toward them over her shoulder in a warm come-with-me invitation. The companion's hand and sleeve enter the lower foreground. Her three-quarter face, full outfit and shoes are visible.
+Setting: A sunlit Venice canal with softly weathered pastel palazzos, moored boats and a small stone bridge farther along the water. Golden reflections and a few distant pedestrians give the scene life while keeping Claire and the linked hands central.
+Hairstyle: Long loose side-parted auburn waves.
+Piercing: A single small nose stud in her right nostril (her anatomical right).
+Clothing and accessories: A dusty-rose fitted long-sleeve fine-knit top, ivory high-waisted tailored ankle trousers, a cropped navy blazer, burgundy leather ballet flats, a compact burgundy shoulder bag and small gold hoop earrings.
+Nails: Glossy deep-berry fingernails.
+Expression: Warm, playful smile back toward her companion, inviting them to follow her across the bridge.
+Lighting: Golden-hour canal light with gentle sky fill on her face, a soft auburn rim and warm reflections beneath the bridge.
+
+33. Late-night vinyl and tea
+Current favorite: Claire 33\Claire 33 - Level S+.png
+Current visual style: Stylized 3D animation | Match | Grade S+
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions, Claire 6\Claire 6 - Level S.png for primary facial identity, and Claire headshot.png as a supporting identity check. Follow the hairstyle and clothing text below.
+Revision: Forward-looking 2026-11-28 update: gentle downward glance at the cat; fine blue-and-white striped men's shirt worn over covered navy lounge shorts retained. Loose hair, white nails, seated tea pose, brick setting, saved S+ favorite and observations unchanged. Revised generation remains untested.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s. Use the headshot as a secondary identity check, with Claire 6 leading facial shape. Use animation-forward, semi-realistic CGI with sculpted expressive features, green eyes, freckle-free skin, soft shading and organized hair shapes.
+Scene and composition: Full-length three-quarter view of Claire settled comfortably on a sofa in an exposed-brick listening corner at night, listening to vinyl while holding a rounded ceramic mug of tea in both hands. Keep her seated body and mug-holding pose unchanged; she gently lowers her chin and eyes toward the sleepy cat curled on the neighboring sofa cushion.
+Hairstyle: Long auburn hair fully down, loose and gently tousled over her shoulders.
+Clothing and accessories: An oversized men's cotton button-down shirt with fine, narrow alternating pale-blue and white vertical stripes, long sleeves and a relaxed open collar. She wears fitted navy lounge shorts underneath. The long, loose shirttails drape fully over the shorts in this seated pose, so the shorts are worn but remain covered by the shirt. Barefoot.
+Nails: Short rounded fingernails in white polish.  Toenails white as well
+Setting: A warm red-brown exposed-brick wall fills the background, with a low walnut record-player cabinet, shelves of vinyl records, compact speakers and framed graphic music prints. A sleepy cat is curled on the neighboring sofa cushion. The brick wall and music collection are the visual focus behind her.
+Expression: The same small warm half-smile and relaxed sleepy eyes, softly glancing down at the cat rather than into the distance. Keep the chin dip slight enough that her face remains readable.
+Lighting: Warm amber floor-lamp and cabinet lighting softly illuminate her face, auburn hair and the brick texture. Gentle nighttime interior shadows and softly shaded cinematic CGI color keep the scene intimate.
+
+34. Window-seat train journey
+Current favorite: Claire 34\Claire 34 - Level S.png
+Current visual style: Stylized 3D animation | Match | Grade S
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The clothing and train setting are defined by the text below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-28. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full seated three-quarter view from across the aisle in a quiet passenger train, with the large window on viewer-left. Claire sits upright on a firm upholstered bench with a raised base and its cushion at normal chair height, around 45-50 cm above the floor. One leg is crossed over the other at the knee; the lower foot rests on the floor and the crossed boot hangs naturally above it. Frame her full seated figure, the raised seat base, both lower legs and both boots, with open floor visible below the bench. Her head and eyes turn toward viewer-left through the window as she watches rolling green fields, wooded hills and a winding river. Her face remains visible in a readable three-quarter profile.
+Hairstyle: Long loose side-parted auburn waves, with one side tucked behind her ear.
+Piercing: A single small nose stud in her right nostril (her anatomical right).
+Clothing and accessories: Cranberry fitted long-sleeve scoop-neck top, dark-indigo straight-leg jeans, a cropped ivory fine-knit cardigan worn open, and taupe suede ankle boots with low block heels. Small silver hoops and a delicate pendant.
+Nails: Short rounded fingernails in glossy muted-mauve polish; toes enclosed in the boots.
+Setting: Firm warm-gray train upholstery, a visible raised seat base, a simple window frame and a closed paperback beside her establish the passenger carriage. The countryside remains clearly readable through the glass, with gentle reflections and a soft sense of movement.
+Expression: Quiet, thoughtful half-smile and relaxed eyes focused outside on the passing countryside and river.
+Lighting: Soft daylight from the train window illuminates her face and auburn hair, with gentle interior fill and softly shaded cinematic CGI color.
+
+35. Irish countryside stroll
+Current favorite: Claire 35\Claire 35 - Level S++.png
+Current visual style: Stylized 3D animation | Match | Grade S++
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. Use the modern Irish-heritage clothing, hairstyle and countryside below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-28. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length three-quarter body view of Claire taking an easy stroll along a quiet country lane in Ireland, beside a low dry-stone wall. Lush green meadows, rolling hills and small wildflowers spread behind her. Preserve her walking posture, whole outfit and both visible ankle boots; she makes a small, warm head turn toward an adult companion just beside the camera at her eye level.
+Hairstyle: Long auburn half-up waves with a soft side part and two or three small white daisies tucked into one side of the pinned-back section.
+Piercing: A single small nose stud in her right nostril (her anatomical right).
+Clothing and accessories: A gently fitted cropped ivory Aran sweater with a crew neck, long sleeves and detailed cable-knit texture, a forest-green Donegal-tweed wrap miniskirt with subtle flecked wool texture, and dark-brown leather lace-up ankle boots with low block heels. Small gold hoop earrings and a simple leather shoulder bag. Irish heritage materials in clean, cute, contemporary everyday styling.
+Nails: Short rounded fingernails in glossy deep-berry polish; toes enclosed in the boots.
+Setting: A green Irish countryside lane, a weathered stone wall, flowering meadow edges and distant hills under a bright sky with soft drifting clouds. The landscape feels fresh and open, rather than like a historical village or costume setting.
+Expression: The same warm playful smile, with an easy, level gaze toward her companion beside the camera and a relaxed chin rather than an upward head tilt.
+Lighting: Soft daylight after a passing shower, luminous greenery, gentle facial fill and a warm auburn highlight, with cinematic CGI color and detailed knit and tweed fabrics.
+
+36. Seaside arcade date
+Current favorite: Claire 36\Claire 36 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The arcade look and setting are defined below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-27. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length three-quarter view from her adult date's perspective inside a small retro seaside arcade. Claire pauses beside a colorful pinball machine after a good shot, one hand resting at the flipper button, turning toward her companion with a playfully competitive smile. Her three-quarter face and complete outfit, including the straight-leg jeans and red sneakers, are clearly visible.
+Setting: A few colorful retro arcade cabinets and soft pastel signage form the background. Open sea-facing doors reveal a sunlit boardwalk and blue water, giving the room a relaxed seaside-holiday feel.
+Hairstyle: Long loose side-parted auburn waves.
+Piercing: A single small nose stud in her right nostril (her anatomical right).
+Clothing and accessories: Butter-yellow fitted short-sleeve tee, modern high-waisted dark-indigo straight-leg ankle-length jeans, cherry-red low-top canvas lace-up sneakers, small gold hoop earrings and a delicate gold chain.
+Nails: Glossy deep-berry fingernails.
+Expression: Playful, pleased smile toward her companion, as if teasing them to beat her score.
+Lighting: Soft daylight from the sea-facing doors keeps her face naturally clear, with gentle colored arcade glow on the surrounding machines and background.
+
+37. Daytime art museum
+Current favorite: Claire 37\Claire 37 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. Optional: outfit keeper 9, Archived\Claire 9\Claire 9 - Level B.png, for the champagne draped top only, not its face, body or restaurant setting.
+Revision: Saved result visually reviewed and cataloged on 2026-11-27. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Create a polished, animation-forward semi-realistic CGI illustration of Claire, an adult woman in her early-to-mid 30s.
+
+Use the attached Claire 1 full-body reference for her general height, build and natural proportions. Use the attached Claire 6 image for her facial design, preserving the same facial structure, green almond-shaped eyes, clean even complexion and auburn coloring. Keep her consistent with these references without exaggerating physical features. If the outfit keeper 9 image is attached, use only its champagne draped top as a clothing reference.
+
+Scene: Full-length three-quarter view in a bright art museum. Claire has paused beside a large abstract painting and turns slightly toward an adult companion just outside the frame, sharing an observation about the artwork. She holds a small folded gallery guide in one hand while the other rests lightly on her bag strap. Keep her complete figure and both loafers within frame.
+
+Hair: Loose shoulder-length auburn hair with a side part, softly curved ends and one side tucked behind her ear.
+
+Clothing: Champagne satin draped halter-style camisole with a soft cowl front, inspired by the keeper 9 top. Ink-navy tailored full-length straight-leg trousers and sleek oxblood leather loafers.
+
+Accessories: Small structured oxblood shoulder bag, small gold hoop earrings, a delicate gold bracelet and one subtle nose stud in her anatomical right nostril.
+
+Nails: Short rounded fingernails with glossy deep-berry polish.
+
+Environment: Spacious white-walled galleries, large abstract canvases, pale stone flooring, a sunlit atrium and a few adult museum visitors softly out of focus. The setting feels calm, airy and contemporary.
+
+Expression: Curious, engaged smile with relaxed posture, as if enjoying a thoughtful conversation rather than posing for a photograph.
+
+Lighting and rendering: Soft daytime skylight with gentle warm facial fill. Polished feature-animation character styling, sculpted facial forms, softly shaded skin, organized hair shapes, subtle satin highlights, crisp tailored fabric and refined leather textures.
+
+39. Fireworks by the lake
+Current favorite: Claire 39\Claire 39 - Level S.png
+Current visual style: Stylized 3D animation | Match | Grade S
+Reference: Attach only Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The new dress cut, braid, sandals and lakeside scene are defined below; older 39 images are not wardrobe references.
+Revision: Saved result visually reviewed and cataloged on 2026-11-28. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Create a polished, animation-forward semi-realistic CGI illustration of Claire, an adult woman in her early-to-mid 30s.
+
+Use the attached Claire 1 full-body reference for her general height, build and natural proportions. Use the attached Claire 6 image for her facial design, preserving the same facial structure, green almond-shaped eyes, clean even complexion and auburn coloring. Keep her consistent with these references without exaggerating physical features.
+
+Scene: Full-length group view on a broad lakeside boardwalk during a warm evening fireworks display. Claire has paused beside the railing with two adult friends. Place the camera along the boardwalk beside her rather than directly in front: her body is more side-on toward the lake, and her head and eyes lift toward a firework burst above the far shore. Keep her visible facial profile, complete figure, bare legs and both sandals within frame, with generous space for the lake, fireworks and their reflections beyond the railing. One hand holds a stemmed glass of wine naturally at waist level while the other rests lightly on the railing; her shoulder bag hangs from its strap.
+
+Hair: Long auburn hair in a loosely woven side fishtail braid resting over her left shoulder, with a soft side part and a few controlled face-framing strands. The braid has an organized, gently textured shape and a simple dark tie at the end.
+
+Clothing: Sleeveless espresso-brown soft leather wrap minidress with a gently draped V neckline, a naturally fitted waist and a diagonal wrap overlap ending at mid-thigh. The leather has a supple semi-matte finish, subtle seams, gentle creasing and restrained highlights. Bare legs and warm-gold leather open-toe sandals with slim crossed instep straps, a delicate ankle strap and medium block heels.
+
+Accessories: Small black shoulder bag with a slim strap, small gold hoop earrings, a delicate gold bracelet and one subtle nose stud in her anatomical right nostril.
+
+Nails: Short rounded fingernails and toenails with matching glossy copper polish.
+
+Friends: Two adult friends with distinct faces, hairstyles and varied contemporary evening outfits share the display beside Claire without obscuring her outfit. The Claire 1 and Claire 6 identity references apply only to Claire; render all three adults in the same animation-forward CGI style.
+
+Environment: A wide, calm lake beneath a deep blue night sky. Large gold, rose and blue fireworks bloom above the far shore, reflected in long shimmering streaks across the water. A low dark tree line and scattered distant shoreline lights frame the lake. The spacious timber boardwalk has a simple railing at the water's edge and softly glowing lanterns. Keep the fireworks and their water reflections clearly readable.
+
+Expression and pose: A naturally delighted smile as she watches the fireworks with her friends, relaxed shoulders and an easy balanced standing stance beside the railing. Her gaze follows the display rather than the camera; the wine glass stays low and clear of her face.
+
+Lighting and rendering: Gentle warm boardwalk lighting keeps Claire's face, green eyes and espresso dress clear, with a soft auburn highlight along the braid. Cool lake light and restrained firework-color accents complement the warm facial fill. Polished feature-animation character styling, sculpted facial forms, softly shaded skin, organized hair shapes, refined supple-leather texture, subtle gold-leather highlights, luminous fireworks and shimmering water reflections.
+
+40. Autumn bookshop steps
+Current favorite: Claire 40\Claire 40 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach only Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The bookshop scene and argyle outfit are defined below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-29. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Create a polished, animation-forward semi-realistic CGI illustration of Claire, an adult woman in her early-to-mid 30s.
+
+Use the attached Claire 1 full-body reference for her general height, build and natural proportions. Use the attached Claire 6 image for her facial design, preserving the same facial structure, green almond-shaped eyes, clean even complexion and auburn coloring. Keep her consistent with these references without exaggerating physical features.
+
+Scene: Full-length side view outside a small independent bookshop on a mild autumn afternoon. Claire has paused on the broad stone landing close to the display window on viewer-left to examine a particular book on a lower shelf. She stands in a casually staggered stance, with her weight resting comfortably on one leg and the other knee softly relaxed. Her upper body inclines slightly toward the window, giving the posture a clear purpose. Her free hand rests lightly on the window ledge, while her other hand loosely holds her purchased clothbound book beside her thigh. Her shoulder bag hangs naturally without her gripping its strap. Keep her complete outfit, argyle socks and both loafers visible. Capture a candid browsing moment rather than a fashion pose.
+
+Hair: Loose shoulder-length auburn waves with a soft side part, one side tucked back with a small tortoiseshell barrette.
+
+Clothing: Fitted ivory fine-gauge long-sleeve mock-neck knit top tucked neatly into a plain charcoal wool box-pleated miniskirt with a narrow fitted waistband and a mid-thigh hem. A few broad, crisp box pleats are stitched flat over the upper hips and release nearer the hem, creating only a restrained flare. The skirt has a symmetrical non-wrap front, without a side knot or diagonal overlap. Keep the charcoal cloth solid so the socks supply the outfit's pattern. Opaque knitted knee-high socks end just below the knees. Their full argyle pattern wraps around both legs continuously from cuff to ankle: alternating ivory, charcoal and burgundy diamonds crossed by fine diagonal lines. Keep the pattern clearly readable over the entire visible sock shafts. Burgundy leather round-toe loafers with small gold horsebit details and medium block heels leave the patterned socks fully exposed above the shoes.
+
+Accessories: Small warm-brown shoulder bag with a slim strap, small gold stud earrings, a slim gold bracelet and one subtle nose stud in her anatomical right nostril.
+
+Nails: Short rounded fingernails with glossy deep-plum polish.
+
+Environment: An inviting bookshop with a deep-green wooden door, tall display windows filled with books, softly glowing interior shelves and a simple hanging shop sign. Dry gold and russet leaves gather beside the stone steps and cobbled pavement. An autumn tree and a few softly out-of-focus adult pedestrians give the street a lived-in feel while Claire and her outfit remain the focus.
+
+Expression and pose: Her chin dips gently as her eyes follow the book in the display. Relaxed brows and a small, interested half-smile suggest she has spotted something appealing. Her shoulders remain easy and slightly forward, not pulled back into a rigid upright stance. She stays focused on the window, without turning toward the camera.
+
+Lighting and rendering: Soft late-afternoon golden light with gentle facial fill and warm bookshop-window illumination. Polished feature-animation character styling, sculpted facial forms, softly shaded skin, organized hair shapes, refined fine-gauge knit, softly textured wool and crisp box-pleat folds, continuous argyle diamonds, understated leather highlights and softly detailed autumn leaves.
+
+41. PCH convertible drive
+Current favorite: Claire 41\Claire 41 - Level B.png
+Current visual style: Stylized 3D animation | Match | Grade B
+Reference: Attach only the current Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for her face and eyes in the rear-view mirror. The driving pose, camera, outfit and modern European car are defined below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-29. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Create a polished, animation-forward semi-realistic CGI illustration of Claire, an adult woman in her early-to-mid 30s.
+
+Use the attached current Claire 1 image for body proportions only: her natural build, shoulder-to-hip balance and leg proportions. Give her an ordinary seated driving pose, not Claire 1's standing quadriceps stretch or lifted leg. Use the attached current Claire 6 image only for her reflected face, preserving her facial structure, green almond-shaped eyes, clean even complexion and auburn coloring. Neither reference supplies the pose, clothes, background or gaze.
+
+Scene and composition: A single landscape cockpit view immediately behind Claire's anatomical right shoulder, almost her own driving POV. Her windblown auburn hair fills the upper-left foreground; her face is not directly visible. The road and rear-view mirror sit above the dashboard, her hands and gear lever occupy the middle, and one seated lap leads into the driver's footwell below. Keep the camera behind her shoulder, with a modest downward angle rather than an overhead view.
+
+Seated pose: One Claire sits upright in the left-hand driver's seat with her seatbelt fastened. Her pelvis rests in that seat and exactly two legs extend forward from the same lap, each through one knee and calf to one sandal. Both knees stay at normal seated height below the steering wheel; neither leg is lifted into a stretch. Her left hand steers and her right hand holds the manual gear lever during one gear change. Her left foot presses the clutch on the left side of the footwell; her right foot eases off the accelerator on the right. The center brake is unused. Show the visible portions of her naturally toned legs and one pair of open-toe sandals. Let the steering wheel and lower dashboard naturally hide parts of her thighs and knees instead of forcing every joint into view. No additional knee, third leg or passenger legs.
+
+Mirror reflection: The physical interior rear-view mirror contains only Claire's head and face, with her green eyes clearly matching Claire 6; no body or legs are reflected there. Keep one coherent reflection inside the glass, unobscured by her hair, not a separate portrait or digital screen. Her eyes remain focused on the road. Any right-nostril stud reverses apparent placement naturally in the mirror; do not flip the reference images.
+
+Setting: A Big Sur-inspired stretch of Pacific Coast Highway with a curving two-lane road, coastal cliffs, low guardrails, blue Pacific water and distant haze. A modern European two-seat manual sports convertible, roof lowered, has deep-green bodywork, cognac leather seats, a contemporary dashboard, digital instruments, a compact center display and a leather-covered gear knob.
+
+Hairstyle: Shoulder-length auburn waves lift and stream backward toward the camera in the coastal wind. A narrow ivory headband keeps the front clear while the loose lengths fly behind her in organized, flowing shapes.
+
+Clothing and accessories: Butter-yellow fitted sleeveless scoop-neck minidress in soft matte stretch cotton, with a simple mid-thigh hem. Tan flat open-toe leather sandals with secure heel straps and flexible soles. Small gold hoops, a slim watch and one subtle nose stud in her anatomical right nostril if visible in the mirror.
+
+Makeup and nails: Softly defined lashes and warm rose lips. Short rounded fingernails and toenails with matching glossy terracotta polish, visible on the gear lever and pedals.
+
+Expression: A relaxed, quietly pleased expression seen only in the rear-view mirror, with her eyes focused ahead.
+
+Lighting and rendering: Clear late-morning sunshine, soft blue-sky fill and gentle windshield shadows. Readable green eyes in the mirror, sculpted animated facial forms, softly shaded skin, organized windblown hair and refined leather, metal and fabric retain Claire's CGI character style.
+
+42. Art Deco theatre foyer
+Current favorite: None cataloged or graded.
+Current visual style: Untested new scene; no saved-image classification.
+Reference: Attach only the current Claire 1\Claire 1 - Level S+.png for body proportions in both views and Claire 6\Claire 6 - Level S.png for the face in the mirror. The gown, standing pose and theatre are defined below.
+Revision: New scene added on 2026-11-29. No saved result or grade; generation untested.
+Scene status: Active
+
+Prompt:
+Create a polished, animation-forward semi-realistic CGI illustration of Claire, an adult woman in her early-to-mid 30s.
+
+Use the attached current Claire 1 image for her natural build, shoulder-to-hip balance and leg proportions in both the direct view and reflection. Use the attached current Claire 6 image only for her reflected facial identity, preserving her facial structure, green almond-shaped eyes, clean even complexion and auburn coloring. Do not copy either reference's pose, outfit or background.
+
+Scene and composition: Full-length rear view of Claire pausing in an elegant Art Deco theatre foyer before an evening performance. Place her actual figure on image-left and a tall, wide, floor-reaching beveled mirror ahead of her on image-right. The camera stays behind her and slightly offset, with the mirror angled to show her complete front-facing reflection unobstructed. Include her head, gown and both sandals in the direct back view and the mirror's head-to-toe front view. Her actual face stays turned away from the camera. She stands comfortably with both feet planted, holding a small gold evening clutch low at her side.
+
+Mirror: One physical Claire and one coherent reflection of the same woman, wearing the same gown and accessories in the same pose. The reflected front shows the cowl neckline, waist, complete skirt and sandals; the direct view shows the open back. Keep the glass clear and the reflection inside its frame, with no second woman, extra mirror or camera reflection. Her nose stud belongs in her anatomical right nostril, naturally reversed in apparent placement by the reflection.
+
+Hairstyle: Auburn hair swept into a soft low evening chignon with controlled side strands, leaving the gown's open back unobscured.
+
+Clothing and accessories: Deep-plum velvet column gown with narrow shoulder straps, a softly draped front cowl neckline and a low open back ending at the natural waist. The slim ankle-skimming skirt leaves both gold open-toe ankle-strap block-heeled sandals readable. Small gold drop earrings, delicate bracelet, gold clutch and one subtle right-nostril stud.
+
+Makeup and nails: Defined upper lashes, warm rose lips and softly modeled cheeks. Short rounded fingernails and toenails with matching glossy deep-plum polish.
+
+Environment: Cream marble columns, geometric brass trim, warm wall sconces, a chandelier and softly lit theatre doors. The large architectural mirror is a foyer feature, not a dressing-room mirror; keep the floor in front of it clear.
+
+Expression and rendering: A composed, quietly pleased smile seen in the mirror, eyes toward her own reflection. Warm evening light, sculpted facial forms, softly shaded skin, organized hair and restrained velvet highlights retain Claire's feature-animation CGI style.
+
+43. Hotel elevator lobby
+Current favorite: Claire 43\Claire 43 - Level S.png
+Current visual style: Stylized 3D animation | Match | Grade S
+Reference: Attach only the current Claire 1\Claire 1 - Level S+.png for body proportions in both views and Claire 6\Claire 6 - Level S.png for the face in the mirror. The halter dress, standing pose and elevator lobby are defined below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-29. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Create a polished, animation-forward semi-realistic CGI illustration of Claire, an adult woman in her early-to-mid 30s.
+
+Use the attached current Claire 1 image for her natural build, shoulder-to-hip balance and leg proportions in both the direct view and reflection. Use the attached current Claire 6 image only for her reflected facial identity, preserving her facial structure, green almond-shaped eyes, clean even complexion and auburn coloring. Do not copy either reference's pose, outfit or background.
+
+Scene and composition: Full-length rear view of Claire waiting for a lift in a refined contemporary hotel lobby before an evening out. Her actual figure occupies image-left, facing a broad floor-to-ceiling mirror ahead on image-right beside the elevator doors. Offset the camera slightly behind her so the entire front-facing reflection is clear without her back blocking it. Show her complete back view and the mirror's complete head-to-toe front view, including both sandals. Her face is seen only in the mirror. Both feet are comfortably planted, shoulders relaxed, with a small evening clutch held low in one hand and her other arm resting naturally at her side.
+
+Mirror: One physical Claire and one coherent reflection, not two separate women. Both views share the same proportions, hairstyle, scarlet dress, jewelry, nails and pose. The direct view reveals the open back; the reflection reveals the high halter neckline and full front silhouette. Use one clean architectural mirror, with no repeated reflections or camera visible in the glass. A single nose stud remains in her anatomical right nostril, with normal mirror reversal.
+
+Hairstyle: Auburn hair arranged in a smooth high French twist with a few controlled face-framing strands, leaving her neck and open back clear.
+
+Clothing and accessories: Scarlet satin halter minidress with a high front neckline, a softly fitted waist, an open back ending at the natural waist and a clean mid-thigh hem. Bronze open-toe ankle-strap sandals with high stiletto heels. Small gold hoops, a delicate bracelet, compact bronze evening clutch and one subtle right-nostril stud.
+
+Makeup and nails: Defined upper lashes, softly warm cheeks and muted rose lips. Short rounded fingernails and toenails with matching glossy bronze polish.
+
+Environment: Brushed-brass elevator doors, pale stone walls, contemporary sconces and warm marble flooring. The large mirror is a separate wall panel; other surfaces are matte enough to avoid additional reflected figures. Keep her reflection clear to the floor, without furniture or plants obscuring it.
+
+Expression and rendering: A relaxed, confident small smile in the mirror as she waits for the lift. Soft warm lobby lighting, sculpted animated facial forms, softly shaded skin, organized hair and subtle champagne-satin and bronze-leather highlights retain Claire's CGI character style.
+
+44. Aquarium tunnel visit
+Current favorite: Claire 44\Claire 44 - Level B.png
+Current visual style: Stylized 3D animation | Match | Grade B
+Reference: Use one attached Claire image as a general visual guide, without exact body-ratio or facial-matching instructions.
+Revision: Saved result visually reviewed and cataloged on 2026-11-29. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Create a full-body image of Claire, an adult woman in her early-to-mid 30s, walking through a spectacular glass aquarium tunnel. A huge manta ray glides overhead, and she turns toward the camera with a delighted, slightly surprised smile, as though sharing the discovery with someone beside her.
+
+Clothing and accessories: A cute coral-pink scrunch minidress, with soft ruching down both sides, little drawstring bows at the hem, a sweetheart neckline and short puff sleeves. Clean white canvas sneakers, a small ivory crossbody bag, delicate gold hoop earrings and glossy peach nails.
+
+Hairstyle: Auburn hair loosely half-up, with a few strands framing her face.
+
+Scene and composition: Capture her mid-step in a relaxed three-quarter view, with her entire outfit and shoes visible. The curved tunnel surrounds her with turquoise water, shimmering schools of fish and distant coral formations. Gentle underwater light patterns ripple across the walkway, while soft neutral lighting keeps her face and the dress's coral color clear.
+
+Expression: Delighted, slightly surprised smile toward the camera, sharing the sight of the manta ray overhead.
+
+Lighting and rendering: Polished, animation-forward semi-realistic CGI with expressive green eyes, sculpted facial features, softly shaded skin, believable gathered fabric and cinematic depth. The mood is playful, romantic and full of wonder, not photographic.
+
+45. Railway-station piano
+Current favorite: Claire 45\Claire 45 - Level A.png
+Current visual style: Semi-realistic CGI / cinematic illustration | Borderline | Grade A
+Reference: Use one attached Claire image as a general visual guide, without exact body-ratio or facial-matching instructions.
+Revision: Saved result visually reviewed and cataloged on 2026-11-29. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Create a full-body image of Claire, an adult woman in her early-to-mid 30s, using the attached Claire image as a general visual guide.
+
+Scene and composition: Claire plays a public baby grand piano in a beautiful historic railway concourse during a quiet late morning. Tall arched windows, elegant ironwork and distant travelers establish the station without crowding her. Place the camera alongside the keyboard at a three-quarter side angle, keeping her facial profile, hands, dress and shoes visible. She sits naturally on the piano bench, with her right foot using the sustain pedal.
+
+Clothing: A chocolate-brown satin drop-waist dress with a softly draped neckline and slender shoulder straps. Its elongated bodice continues to a dropped waist at the hips, where a softly pleated skirt begins, ending just above her knees. The low waistline should clearly distinguish it from a conventional waist-fitted dress. Burgundy leather Mary Jane shoes with medium block heels, small antique-gold earrings and a delicate pendant necklace.
+
+Hair and nails: Auburn hair gathered into a loose low twist, with a soft side part and a few controlled strands near her cheek. Glossy wine-red fingernails.
+
+Expression and gaze: Quietly absorbed in the music. Her green eyes look down toward the keys, her brows remain softly relaxed, and a faint closed-mouth smile suggests she is enjoying a familiar melody. Her head inclines slightly toward the keyboard; she is not posing for the camera.
+
+Lighting and rendering: Broad window light softly illuminates her face and the chocolate satin. Restrained highlights on the polished piano, gentle architectural depth and cool daylight balanced with warm interior tones. Polished animation-forward semi-realistic CGI with expressive sculpted features and believable fabric folds, not photographic.
+
+46. Apple-orchard afternoon
+Current favorite: Claire 46\Claire 46 - Level S.png
+Current visual style: Stylized 3D animation | Match | Grade S
+Reference: Use one attached Claire image as a loose appearance guide, without exact body-ratio or facial-matching instructions.
+Revision: Saved result visually reviewed and cataloged on 2026-11-29. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Active
+
+Prompt:
+Create a full-length image of Claire, an adult woman, in a sunny apple orchard. Use the attached image as a loose guide to her appearance.
+
+Scene: She is picking a red apple from a low branch. A woven basket sits on a wooden crate beside her.
+
+Clothing: A dark navy denim pinafore minidress over a plain ivory tube top, with tan flat ankle-strap sandals and small gold hoop earrings. The dress has little brass buckles and a straight-cut skirt with no flare.
+
+Nails: Glossy cherry-red fingernails and toenails.
+
+Hair and expression: Auburn hair loosely half-up with a small peach ribbon. She looks at the apple with a cheerful smile, enjoying the moment.
+
+Style: Polished, animation-forward semi-realistic CGI. Warm afternoon light, softly shaded skin, gentle fabric textures and leafy trees in the background. Cute and relaxed, not photographic.
+
+3. Gala arrival
+Current favorite: Archived\Claire 3\Claire 3 - Level S.png
+Current visual style: Stylized 3D animation | Match | Grade S
+Reference: Attach the current Claire 1\Claire 1 - Level S+.png for body proportions and the approved current Claire 6\Claire 6 - Level S.png for facial identity. The current Claire 3 is optional for the existing gala outfit, hair, pose and setting only.
+Revision: Saved result visually reviewed and cataloged on 2026-11-27. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot. Outfit keeper: approved asset retained by SHA256; see Claire Scene State.json.
+
+Prompt:
+Use the attached current Claire 1 image for Claire's body proportions and the attached approved current Claire 6 image for her facial identity. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length three-quarter view at an elegant gala entrance. Claire pauses with her clutch at her side, looking toward the arriving guests. The gown's draped silhouette, sandals, polished floor and softly focused formal guests are visible.
+Hairstyle: High swept-up auburn evening updo with loose face-framing strands.
+Clothing and accessories: Emerald one-shoulder draped floor-length gown with a front slit, gold ankle-strap sandals, metallic gold clutch and drop earrings.
+Expression: Composed small smile, looking toward nearby guests.
+Lighting: Warm architectural entrance lighting against a dusky mountain skyline.
+
+4. Farmers' market
+Current favorite: Archived\Claire 4\Claire 4 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below. For scene 4, the current image supplies the market and base outfit only; use the new sandals and pedicure in the text.
+Revision: Standardized Claire 1 body / Claire 6 face references; approved scene, outfit, hairstyle, pose and lighting content retained.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s. Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Claire pauses beside a peach stall at a sunny farmers' market, holding a small tasting dish and fork, with a woven raffia tote on her arm. She shares a warm, relaxed smile with an adult stallholder. Her long auburn hair is worn half-up with loose soft waves.
+
+She wears an apricot gathered halter blouse, a terracotta asymmetric wrap skirt, round warm-toned earrings, and stylish tan leather strappy sandals with low block heels and small gold buckles. Her toenails are painted glossy coral.
+
+Render polished, expressive, animated-feature semi-realistic CGI with softly sculpted facial planes, organized hair and gently shaded skin rather than live-action photography. Warm morning light filters through the trees, with soft facial fill and natural skin color. Use a full-length three-quarter view with her face clear and sandals visible; colorful fruit stalls and other adult shoppers remain secondary.
+
+9. Restaurant dinner
+Current favorite: Archived\Claire 9\Claire 9 - Level B.png
+Current visual style: Photo-like realism | Off target | Grade B
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Standardized Claire 1 body / Claire 6 face references; approved scene, outfit, hairstyle, pose and lighting content retained.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot. Outfit keeper: approved asset retained by SHA256; see Claire Scene State.json.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s. Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Show Claire's full seated figure at a warmly lit restaurant table. She sits comfortably with her legs crossed, angled toward an adult dinner companion, holding a water glass and smiling warmly in conversation.
+
+Her long straight auburn hair has a slim plum headband. She wears a champagne satin cowl-neck halter top, an aubergine velvet miniskirt, taupe slingback pumps, drop earrings and a slim watch.
+
+Include a small flower arrangement, a table setting and softly focused diners, with amber lamps and gentle candlelight.
+
+11. Raft landing
+Current favorite: Archived\Claire 11\Claire 11 - Level B.png
+Current visual style: Photo-like realism | Off target | Grade B
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Standardized Claire 1 body / Claire 6 face references; approved scene, outfit, hairstyle, pose and lighting content retained.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length view in shallow water at a rocky river landing after a rafting trip. Claire holds a paddle in one hand and the raft's rope in the other, helping bring a blue raft ashore. Adult rafters, a forested gorge and moving water form the background.
+Hairstyle: Two damp auburn braids beneath a gray patterned baseball cap.
+Clothing and accessories: Navy long-sleeve rashguard, dark swimming briefs, red-and-black life jacket, gray patterned cap and black river sandals.
+Expression: Excited open smile toward the rafting group.
+Lighting: Bright natural river daylight with water reflections and lifelike skin highlights.
+
+15. Record-shop listening
+Current favorite: Archived\Claire 15\Claire 15 - Level B.png
+Current visual style: Photo-like realism | Off target | Grade B
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Standardized Claire 1 body / Claire 6 face references; approved scene, outfit, hairstyle, pose and lighting content retained.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length standing view beside a record-shop counter. Claire holds one headphone cup while listening, with her other hand resting beside a record sleeve and turntable. Vinyl shelves, wood surfaces and trailing plants establish the shop.
+Hairstyle: Long loose auburn hair with soft waves, worn under over-ear headphones.
+Clothing and accessories: Lilac batwing knit sweater, espresso satin bias-cut midi skirt, burgundy square-toe mules and slim-framed glasses.
+Expression: Quiet, pleased listening smile.
+Lighting: Warm shop lamps mixed with softly filtered window light.
+
+16. Food-bank volunteering
+Current favorite: Archived\Claire 16\Claire 16 - Level B.png
+Current visual style: Semi-realistic CGI / cinematic illustration | Borderline | Grade B
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Standardized Claire 1 body / Claire 6 face references; approved scene, outfit, hairstyle, pose and lighting content retained.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length view beside a food-packing table. Claire lowers a can into an open cardboard box while sharing a smile with an adult volunteer. Produce bags, stacked cans, a trolley and other adults packing food provide the context.
+Hairstyle: Low loose auburn bun with softly escaping face-framing strands.
+Clothing and accessories: Forest-green fitted short-sleeve polo, beige cuffed shorts, brown two-strap Birkenstock-style sandals, slim watch and dark plum nail polish.
+Expression: Friendly open smile toward a fellow volunteer.
+Lighting: Soft warm daylight through community-room windows.
+
+19. Pasta-making class
+Current favorite: Archived\Claire 19\Claire 19 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Standardized Claire 1 body / Claire 6 face references; approved scene, outfit, hairstyle, pose and lighting content retained.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot. Outfit keeper: approved asset retained by SHA256; see Claire Scene State.json.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length view at a wooden cooking-class counter. Claire turns a pasta machine's handle and supports the emerging pasta sheet with her other hand, glancing toward an adult instructor. Flour, eggs and other adult participants provide the context.
+Hairstyle: Center-parted auburn hair arranged in two low buns behind the ears.
+Clothing and accessories: Fitted rose square-neck bodysuit with short sleeves, dark-wash denim miniskirt, ivory waist apron with rose trim, burgundy leather Mary Jane flats and a slim watch.
+Expression: Small friendly smile toward the instructor.
+Lighting: Warm kitchen daylight and soft pendant-lamp accents.
+
+20. Sailing crew
+Current favorite: Archived\Claire 20\Claire 20 - Level B.png
+Current visual style: Photo-like realism | Off target | Grade B
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Standardized Claire 1 body / Claire 6 face references; approved scene, outfit, hairstyle, pose and lighting content retained.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length view aboard a sailboat. Claire holds the tiller with one hand and a sailing line with the other, looking toward an adult crew member beside a winch. The boom, rigging, deck, sparkling water and distant shoreline are visible.
+Hairstyle: Low auburn knot beneath a beige bucket hat, with windblown wisps.
+Clothing and accessories: Rust short-sleeve button-front shirt, relaxed stone shorts, gray-and-black life jacket, beige chin-strap bucket hat, black fingerless sailing gloves and navy boat shoes.
+Expression: Attentive, engaged look toward a crew member.
+Lighting: Bright warm daylight balanced by cool blue water and sky.
+
+22. Rainy crossing
+Current favorite: Archived\Claire 22\Claire 22 - Level B.png
+Current visual style: Stylized 3D animation | Match | Grade B
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Standardized Claire 1 body / Claire 6 face references; approved scene, outfit, hairstyle, pose and lighting content retained.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot. Outfit keeper: approved asset retained by SHA256; see Claire Scene State.json.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length three-quarter view strolling across a wet city pedestrian crossing. Claire holds a clear dome umbrella above her head and carries a plum crossbody bag. A flower shop, reflected street lights and softly focused pedestrians create the rainy setting.
+Hairstyle: Straight shoulder-length auburn hair with a side part.
+Clothing and accessories: Berry-magenta belted coatdress with notched lapels, charcoal tights, dark brown knee-high boots and a plum crossbody bag; clear dome umbrella.
+Expression: Quiet, content small smile toward the street ahead.
+Lighting: Soft overcast rainy daylight, with warm shop-window reflections on wet paving.
+
+24. Ice-skating glide
+Current favorite: Archived\Claire 24\Claire 24 - Level B.png
+Current visual style: Stylized 3D animation | Match | Grade B
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Standardized Claire 1 body / Claire 6 face references; approved scene, outfit, hairstyle, pose and lighting content retained.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length side/three-quarter view gliding across an indoor ice rink. Claire balances on one skate, the other leg bent and lifted behind her, with her arms extended naturally for balance. Both white skates, blade contact and reflected rink lights are visible; other skaters remain distant.
+Hairstyle: Single low auburn braid with loose strands beside the face.
+Clothing and accessories: Forest-green fitted zip-front skating jacket, charcoal high-neck thermal top, black leggings, black gloves and white figure skates.
+Expression: Calm concentration toward the direction of travel.
+Lighting: Cool rink light with soft reflections on the ice and gentle warm facial accents.
+
+27. Observatory stargazing
+Current favorite: Archived\Claire 27\Claire 27 - Level C.png
+Current visual style: Stylized 3D animation | Match | Grade C
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Standardized Claire 1 body / Claire 6 face references; approved scene, outfit, hairstyle, pose and lighting content retained.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Full-length view on an observatory terrace beside a tripod telescope. Claire holds a star chart and points toward the night sky, looking along her raised hand. An observatory dome, softly focused adult visitors and distant mountains remain secondary.
+Hairstyle: Low auburn ponytail beneath a charcoal knit beanie.
+Clothing and accessories: Forest-green long open coat, burgundy top, charcoal A-line skirt, charcoal patterned tights, muted rust scarf, dark brown ankle boots and small brown crossbody bag.
+Expression: Interested small smile while pointing out a star.
+Lighting: Cool star-filled night sky balanced by warm observatory and terrace lantern light.
+
+30. Office report discussion
+Current favorite: Archived\Claire 30\Claire 30 - Level B.png
+Current visual style: Stylized 3D animation | Match | Grade B
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current favorite is optional for scene/outfit content only; follow the hairstyle and clothing text below.
+Revision: Standardized Claire 1 body / Claire 6 face references; approved scene, outfit, hairstyle, pose and lighting content retained.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s. Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes.
+Scene and composition: Waist-up seated three-quarter portrait at an office desk. Claire holds a pen over a printed report with blue bar and pie charts, looking toward an adult colleague just outside the frame. A laptop, mug, bookshelves and plants establish the office.
+Hairstyle: Straight shoulder-length auburn hair with a deep side part.
+Clothing and accessories: Periwinkle blazer over an ivory scoop-neck blouse, tortoiseshell glasses, small gold hoops and blue-purple manicure.
+Expression: Attentive, confident small smile toward a colleague.
+Lighting: Soft warm office-window light and gentle desk illumination.
+
+31. Balcony herb watering
+Current favorite: Archived\Claire 31\Claire 31 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The current Archived\Claire 31\Claire 31 - Level A.png is optional for the retained outfit, hair and balcony only, not her older face or body proportions; follow the new pose and expression below.
+Revision: Saved result visually reviewed and cataloged on 2026-11-27. Exact generation inputs remain unverified; standalone prompt body preserved.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot.
+
+Prompt:
+Use the attached Claire 1 image for Claire's body proportions and the attached Claire 6 image for her face. Claire is an adult woman in her early-to-mid 30s, about 5'5". Match Claire 1's overall silhouette and torso-to-leg proportions, and Claire 6's facial structure, green almond-shaped eyes and freckle-free skin. Use animation-forward, semi-realistic CGI character rendering with sculpted facial features, softly shaded skin and organized hair shapes. Claire 1 and Claire 6 control her body and face; any attached current Claire 31 image supplies only the retained outfit, hairstyle and balcony.
+Scene and composition: Full-length three-quarter view from the open apartment door onto the sunny balcony. Claire pauses after watering the potted basil, standing upright beside the herb table with the metal watering can lowered in one hand. She holds out a small fresh basil sprig in her other hand toward an adult companion just inside the doorway, looking up to share the moment. Her face is clearly visible in three-quarter view. Lavender, rosemary, flowers, a patio chair and distant desert mountains retain the balcony setting.
+Hairstyle: Long side-parted auburn half-up hair, with loose mostly straight lengths.
+Clothing and accessories: Lavender square-neck short-sleeve ribbed top, ivory cuffed high-waist shorts, tan belt, ivory flat slide sandals and lavender pedicure.
+Nails: Lavender fingernails to match her existing lavender pedicure.
+Expression: Bright, amused smile toward her companion, with open, engaged eyes, as if inviting them to enjoy the basil's scent.
+Lighting: Warm morning balcony sunlight, with leaf shadows on the floor and plants and soft sky fill keeping her face and eyes clear.
+
+38. Morning harbor walk
+Current favorite: Archived\Claire 38\Claire 38 - Level A.png
+Current visual style: Stylized 3D animation | Match | Grade A
+Reference: Attach Claire 1\Claire 1 - Level S+.png for body proportions and Claire 6\Claire 6 - Level S.png for facial identity. The harbor outfit and setting are defined below.
+Revision: Retired 2026-11-28: selected A favorite and original prompt body preserved for history. Its wide-brim straw sunhat is retained in the active scene 21 prompt.
+Scene status: Retired - preserved for history; excluded from active gallery and pivot.
+
+Prompt:
+Create a polished, animation-forward semi-realistic CGI illustration of Claire, an adult woman in her early-to-mid 30s.
+
+Use the attached Claire 1 full-body reference for her general height, build and natural proportions. Use the attached Claire 6 image for her facial design, preserving the same facial structure, green almond-shaped eyes, clean even complexion and auburn coloring. Keep her consistent with these references without exaggerating physical features.
+
+Scene: Full-length three-quarter view during a leisurely morning walk along a small harbor. Claire strolls on a broad pedestrian quay, turning her face slightly toward the moored boats with a relaxed smile. One hand lightly steadies the brim of her straw hat in the sea breeze, while her other arm swings naturally. Keep her complete figure and both sandals within frame.
+
+Hair: Loose side-parted auburn waves beneath a natural straw sunhat, with a few strands moving gently in the breeze.
+
+Clothing: Fitted ivory linen sleeveless square-neck button-front top, terracotta tailored shorts and flat natural woven espadrille sandals with jute soles and open toes.
+
+Accessories: Straw sunhat with a simple tan ribbon, small gold hoop earrings, a delicate gold necklace and one subtle nose stud in her anatomical right nostril.
+
+Nails: Short rounded fingernails and toenails with matching glossy deep-berry polish.
+
+Environment: Small sailboats and fishing boats moored beside the quay, coiled ropes, gently rippling blue water, pale waterfront buildings and a quiet harbor cafe opening for the morning. A light sea breeze gives the scene an easy coastal feel.
+
+Expression: Bright, contented smile and an unhurried walking posture, enjoying the boats and morning air.
+
+Lighting and rendering: Soft golden morning light, cool reflected light from the water and gentle facial fill beneath the hat brim. Polished feature-animation character styling, sculpted facial forms, softly shaded skin, organized hair shapes, refined linen texture, woven straw and jute details.
